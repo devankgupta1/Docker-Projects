@@ -1,0 +1,20 @@
+package com.devank.student;
+
+import java.util.List;
+
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController 
+public class StudentController 
+{
+	
+	public List<Student> getStudents()
+	{
+		
+		
+		
+		return List.of(new Student(101, "steve", 23));
+	}
+
+
+}
